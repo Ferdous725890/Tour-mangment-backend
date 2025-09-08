@@ -3,7 +3,7 @@ import { Types } from "mongoose";
 
 export enum Role {
     SUPER_ADMIN = "SUPER_ADMIN",
-    ADMING = "ADMING",
+    ADMIN = "ADMIN",
     USER = "USER",
     GUIDE = "GUID"
 }
@@ -15,7 +15,7 @@ export enum isActive {
 }
 
 export interface IAuthProvider {
-    provider : string
+    provider : "google"| "credential"
     providerid : string
 }
 

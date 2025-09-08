@@ -35,4 +35,4 @@ const userSchema = new Schema<IUser>({
     versionKey : false
 });
 
-export const user = model<IUser>("user", userSchema)
+export const User = model<IUser>("User", userSchema)
